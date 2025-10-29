@@ -1,0 +1,6 @@
+# Archivos sensibles
+.env
+*.json
+__pycache__/
+*.pyc
+.streamlit/
